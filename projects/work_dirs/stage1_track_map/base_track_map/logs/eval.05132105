@@ -1,0 +1,57 @@
+No CUDA runtime is found, using CUDA_HOME='/opt/conda/'
+Traceback (most recent call last):
+  File "/home/jovyan/UniAD/./tools/test.py", line 16, in <module>
+    from projects.mmdet3d_plugin.datasets.builder import build_dataloader
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/__init__.py", line 5, in <module>
+    from .datasets.pipelines import (
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/datasets/pipelines/__init__.py", line 6, in <module>
+    from .occflow_label import GenerateOccFlowLabels
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/datasets/pipelines/occflow_label.py", line 5, in <module>
+    from projects.mmdet3d_plugin.uniad.dense_heads.occ_head_plugin import calculate_birds_eye_view_parameters
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/__init__.py", line 2, in <module>
+    from .dense_heads import *
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/dense_heads/__init__.py", line 3, in <module>
+    from .motion_head import MotionHead
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/dense_heads/motion_head.py", line 17, in <module>
+    from .motion_head_plugin.motion_utils import nonlinear_smoother
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/dense_heads/motion_head_plugin/__init__.py", line 3, in <module>
+    from .motion_deformable_attn import MotionTransformerAttentionLayer, MotionDeformableAttention
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/dense_heads/motion_head_plugin/motion_deformable_attn.py", line 21, in <module>
+    from projects.mmdet3d_plugin.uniad.modules.multi_scale_deformable_attn_function import MultiScaleDeformableAttnFunction_fp32
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/modules/__init__.py", line 7, in <module>
+    from .encoder import BEVFormerEncoder, BEVFormerLayer
+ModuleNotFoundError: No module named 'projects.mmdet3d_plugin.uniad.modules.encoder'
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 12034) of binary: /opt/conda/envs/uniad2.0/bin/python
+Traceback (most recent call last):
+  File "/opt/conda/envs/uniad2.0/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/opt/conda/envs/uniad2.0/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/home/jovyan/.local/lib/python3.9/site-packages/torch/distributed/run.py", line 798, in <module>
+    main()
+  File "/home/jovyan/.local/lib/python3.9/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 346, in wrapper
+    return f(*args, **kwargs)
+  File "/home/jovyan/.local/lib/python3.9/site-packages/torch/distributed/run.py", line 794, in main
+    run(args)
+  File "/home/jovyan/.local/lib/python3.9/site-packages/torch/distributed/run.py", line 785, in run
+    elastic_launch(
+  File "/home/jovyan/.local/lib/python3.9/site-packages/torch/distributed/launcher/api.py", line 134, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/home/jovyan/.local/lib/python3.9/site-packages/torch/distributed/launcher/api.py", line 250, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+./tools/test.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-05-13_21:05:36
+  host      : jupyter-a-2edjaber2
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 12034)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

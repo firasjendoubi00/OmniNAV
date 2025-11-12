@@ -1,0 +1,25 @@
+Traceback (most recent call last):
+  File "/soft/AIDL/conda_envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 632, in determine_local_world_size
+    return int(nproc_per_node)
+ValueError: invalid literal for int() with base 10: ''
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/soft/AIDL/conda_envs/uniad/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/soft/AIDL/conda_envs/uniad/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/soft/AIDL/conda_envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 798, in <module>
+    main()
+  File "/soft/AIDL/conda_envs/uniad/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 346, in wrapper
+    return f(*args, **kwargs)
+  File "/soft/AIDL/conda_envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 794, in main
+    run(args)
+  File "/soft/AIDL/conda_envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 784, in run
+    config, cmd, cmd_args = config_from_args(args)
+  File "/soft/AIDL/conda_envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 691, in config_from_args
+    nproc_per_node = determine_local_world_size(args.nproc_per_node)
+  File "/soft/AIDL/conda_envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 650, in determine_local_world_size
+    raise ValueError(f"Unsupported nproc_per_node value: {nproc_per_node}") from e
+ValueError: Unsupported nproc_per_node value: 

@@ -1,0 +1,25 @@
+No sympy found
+Traceback (most recent call last):
+  File "/opt/conda/envs/uniad2/lib/python3.9/runpy.py", line 188, in _run_module_as_main
+    mod_name, mod_spec, code = _get_module_details(mod_name, _Error)
+  File "/opt/conda/envs/uniad2/lib/python3.9/runpy.py", line 111, in _get_module_details
+    __import__(pkg_name)
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/__init__.py", line 1465, in <module>
+    from . import _meta_registrations
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_meta_registrations.py", line 7, in <module>
+    from torch._decomp import _add_op_to_registry, global_decomposition_table, meta_table
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_decomp/__init__.py", line 169, in <module>
+    import torch._decomp.decompositions
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_decomp/decompositions.py", line 10, in <module>
+    import torch._prims as prims
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_prims/__init__.py", line 33, in <module>
+    from torch._subclasses.fake_tensor import FakeTensor, FakeTensorMode
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_subclasses/__init__.py", line 3, in <module>
+    from torch._subclasses.fake_tensor import (
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_subclasses/fake_tensor.py", line 13, in <module>
+    from torch._guards import Source
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_guards.py", line 78, in <module>
+    class ShapeGuard(NamedTuple):
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_guards.py", line 79, in ShapeGuard
+    expr: sympy.Expr
+NameError: name 'sympy' is not defined

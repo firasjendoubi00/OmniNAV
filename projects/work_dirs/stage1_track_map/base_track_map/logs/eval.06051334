@@ -1,0 +1,155 @@
+projects.mmdet3d_plugin
+======
+Loading NuScenes tables for version v1.0-mini...
+23 category,
+8 attribute,
+4 visibility,
+911 instance,
+12 sensor,
+120 calibrated_sensor,
+31206 ego_pose,
+8 log,
+10 scene,
+404 sample,
+31206 sample_data,
+18538 sample_annotation,
+4 map,
+Done loading in 0.620 seconds.
+======
+Reverse indexing ...
+Done reverse indexing in 0.1 seconds.
+======
+load checkpoint from local path: ./projects/work_dirs/stage1_track_map/base_track_map/epoch_20.pth
+2025-06-05 13:34:56,271 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.0.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,274 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.1.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,277 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.2.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,280 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.3.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,283 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.4.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,285 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.5.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,288 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.6.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,291 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.7.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,293 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.8.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,296 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.9.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,299 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.10.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,302 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.11.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,304 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.12.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,307 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.13.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,310 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.14.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,312 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.15.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,315 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.16.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,317 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.17.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,320 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.18.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,323 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.19.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,325 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.20.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,328 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.21.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,331 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.22.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,333 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.0.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,338 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.1.conv2 is upgraded to version 2.
+2025-06-05 13:34:56,341 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.2.conv2 is upgraded to version 2.
+[                                                  ] 0/81, elapsed: 0s, ETA:[{'filename': ['./data/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151603512404.jpg', './data/nuscenes/samples/CAM_FRONT_RIGHT/n008-2018-08-01-15-16-36-0400__CAM_FRONT_RIGHT__1533151603520482.jpg', './data/nuscenes/samples/CAM_FRONT_LEFT/n008-2018-08-01-15-16-36-0400__CAM_FRONT_LEFT__1533151603504799.jpg', './data/nuscenes/samples/CAM_BACK/n008-2018-08-01-15-16-36-0400__CAM_BACK__1533151603537558.jpg', './data/nuscenes/samples/CAM_BACK_LEFT/n008-2018-08-01-15-16-36-0400__CAM_BACK_LEFT__1533151603547405.jpg', './data/nuscenes/samples/CAM_BACK_RIGHT/n008-2018-08-01-15-16-36-0400__CAM_BACK_RIGHT__1533151603528113.jpg'], 'ori_shape': [(900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3)], 'img_shape': [(928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3)], 'lidar2img': [array([[ 1.24298977e+03,  8.40649523e+02,  3.27625534e+01,
+        -3.54351139e+02],
+       [-1.82012609e+01,  5.36798564e+02, -1.22553754e+03,
+        -6.44707879e+02],
+       [-1.17025046e-02,  9.98471159e-01,  5.40221896e-02,
+        -4.25203639e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 1.36494654e+03, -6.19264860e+02, -4.03391641e+01,
+        -4.61642859e+02],
+       [ 3.79462336e+02,  3.20307276e+02, -1.23979473e+03,
+        -6.92556280e+02],
+       [ 8.43406855e-01,  5.36312055e-01,  3.21598489e-02,
+        -6.10371854e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 3.23698342e+01,  1.50315427e+03,  7.76231827e+01,
+        -3.02437885e+02],
+       [-3.89320197e+02,  3.20441551e+02, -1.23745300e+03,
+        -6.79424755e+02],
+       [-8.23415292e-01,  5.65940098e-01,  4.12196894e-02,
+        -5.29677094e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[-8.03982245e+02, -8.50723862e+02, -2.64376631e+01,
+        -8.70795988e+02],
+       [-1.08232816e+01, -4.45285963e+02, -8.14897443e+02,
+        -7.08684241e+02],
+       [-8.33350064e-03, -9.99200442e-01, -3.91028008e-02,
+        -1.01645350e+00],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[-1.18656611e+03,  9.23261441e+02,  5.32641592e+01,
+        -6.25341190e+02],
+       [-4.62625515e+02, -1.02540587e+02, -1.25247717e+03,
+        -5.61828455e+02],
+       [-9.47586752e-01, -3.19482867e-01,  3.16948959e-03,
+        -4.32527296e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 2.85189233e+02, -1.46927652e+03, -5.95634293e+01,
+        -2.72600319e+02],
+       [ 4.44736043e+02, -1.22825702e+02, -1.25039267e+03,
+        -5.88246117e+02],
+       [ 9.24052925e-01, -3.82246554e-01, -3.70989150e-03,
+        -4.64645142e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]])], 'pad_shape': [(928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3)], 'scale_factor': 1.0, 'flip': False, 'pcd_horizontal_flip': False, 'pcd_vertical_flip': False, 'box_mode_3d': <Box3DMode.LIDAR: 0>, 'box_type_3d': <class 'mmdet3d.core.bbox.structures.lidar_box3d.LiDARInstance3DBoxes'>, 'img_norm_cfg': {'mean': array([103.53 , 116.28 , 123.675], dtype=float32), 'std': array([1., 1., 1.], dtype=float32), 'to_rgb': False}, 'sample_idx': '3e8750f331d7499e9b5123e9eb70f2e2', 'prev_idx': '', 'next_idx': '3950bd41f74548429c0f7700ff3d8269', 'pcd_scale_factor': 1.0, 'pts_filename': './data/nuscenes/samples/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151603547590.pcd.bin', 'scene_token': 'fcbccedd61424f1b85dcbf8f897f9754', 'can_bus': array([ 6.00120214e+02,  1.64749078e+03,  0.00000000e+00, -9.68669702e-01,
+       -9.68669702e-01, -9.68669702e-01, -9.68669702e-01,  0.00000000e+00,
+        0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+        0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+        5.78155401e+00,  3.31258644e+02])}]
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaachhhhhhref------bev_emb_shap torch.Size([40000, 1, 256])
+[DEBUG] Plotting pts_feats[0] with shape torch.Size([1, 256, 180, 180])
+[INFO] Saving: pts_feat_b0_i0.png
+[INFO] Saved: bev_feat_batch0.png
+accccccccchrrrrrrrrrrreeeeeeeefff00000000000000000000000000000sqqqqqqqqqqqqqsssssssssssssqqqqqqqqqssffff torch.Size([6, 1, 901, 256])
+Traceback (most recent call last):
+  File "./tools/test.py", line 262, in <module>
+    main()
+  File "./tools/test.py", line 231, in main
+    outputs = custom_multi_gpu_test(model, data_loader, args.tmpdir,
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/apis/test.py", line 90, in custom_multi_gpu_test
+    result = model(return_loss=False, rescale=True, **data)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 1156, in forward
+    output = self._run_ddp_forward(*inputs, **kwargs)
+  File "/home/jovyan/mmcv/mmcv/parallel/distributed.py", line 165, in _run_ddp_forward
+    return module_to_run(*inputs[0], **kwargs[0])  # type: ignore
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/detectors/uniad_e2e.py", line 83, in forward
+    return self.forward_test(**kwargs)
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/detectors/uniad_e2e.py", line 355, in forward_test
+    print("aaaaaaaaaaaaaaa8888888888888888888888888888888888888888888888888888",img_metas.shape)
+AttributeError: 'list' object has no attribute 'shape'
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 48751) of binary: /opt/conda/envs/uniad/bin/python
+Traceback (most recent call last):
+  File "/opt/conda/envs/uniad/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/opt/conda/envs/uniad/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 798, in <module>
+    main()
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 346, in wrapper
+    return f(*args, **kwargs)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 794, in main
+    run(args)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 785, in run
+    elastic_launch(
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 134, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 250, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+./tools/test.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-06-05_13:35:13
+  host      : jupyter-a-2edjaber2
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 48751)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

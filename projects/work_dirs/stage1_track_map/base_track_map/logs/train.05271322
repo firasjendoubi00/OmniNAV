@@ -1,0 +1,70 @@
+Traceback (most recent call last):
+  File "/home/jovyan/UniAD/./tools/train.py", line 6, in <module>
+    import sklearn
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/sklearn/__init__.py", line 73, in <module>
+    from .base import clone  # noqa: E402
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/sklearn/base.py", line 19, in <module>
+    from .utils._estimator_html_repr import _HTMLDocumentationLinkMixin, estimator_html_repr
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/sklearn/utils/__init__.py", line 15, in <module>
+    from ._chunking import gen_batches, gen_even_slices
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/sklearn/utils/_chunking.py", line 11, in <module>
+    from ._param_validation import Interval, validate_params
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/sklearn/utils/_param_validation.py", line 17, in <module>
+    from .validation import _is_arraylike_not_scalar
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/sklearn/utils/validation.py", line 21, in <module>
+    from ..utils._array_api import _asarray_with_order, _is_numpy_namespace, get_namespace
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/sklearn/utils/_array_api.py", line 17, in <module>
+    from .fixes import parse_version
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/sklearn/utils/fixes.py", line 17, in <module>
+    import scipy.stats
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/scipy/stats/__init__.py", line 606, in <module>
+    from ._stats_py import *
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/scipy/stats/_stats_py.py", line 49, in <module>
+    from . import distributions
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/scipy/stats/distributions.py", line 11, in <module>
+    from . import _discrete_distns
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/scipy/stats/_discrete_distns.py", line 10, in <module>
+    from scipy.interpolate import interp1d
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/scipy/interpolate/__init__.py", line 167, in <module>
+    from ._interpolate import *
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/scipy/interpolate/_interpolate.py", line 14, in <module>
+    from . import _fitpack_py
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/scipy/interpolate/_fitpack_py.py", line 8, in <module>
+    from ._fitpack_impl import bisplrep, bisplev, dblint  # noqa: F401
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/scipy/interpolate/_fitpack_impl.py", line 103, in <module>
+    'iwrk': array([], dfitpack_int), 'u': array([], float),
+TypeError
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 517606) of binary: /opt/conda/envs/uniad/bin/python
+Traceback (most recent call last):
+  File "/opt/conda/envs/uniad/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/opt/conda/envs/uniad/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/run.py", line 798, in <module>
+    main()
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 346, in wrapper
+    return f(*args, **kwargs)
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/run.py", line 794, in main
+    run(args)
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/run.py", line 785, in run
+    elastic_launch(
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/launcher/api.py", line 134, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/launcher/api.py", line 250, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+./tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-05-27_13:22:14
+  host      : jupyter-a-2edjaber2
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 517606)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

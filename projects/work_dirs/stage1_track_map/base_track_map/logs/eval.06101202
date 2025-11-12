@@ -1,0 +1,104 @@
+projects.mmdet3d_plugin
+======
+Loading NuScenes tables for version v1.0-mini...
+23 category,
+8 attribute,
+4 visibility,
+911 instance,
+12 sensor,
+120 calibrated_sensor,
+31206 ego_pose,
+8 log,
+10 scene,
+404 sample,
+31206 sample_data,
+18538 sample_annotation,
+4 map,
+Done loading in 0.721 seconds.
+======
+Reverse indexing ...
+Done reverse indexing in 0.1 seconds.
+======
+load checkpoint from local path: ./projects/work_dirs/stage1_track_map/base_track_map/epoch_1.pth
+2025-06-10 12:03:05,250 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.0.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,254 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.1.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,257 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.2.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,260 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.3.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,263 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.4.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,265 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.5.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,268 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.6.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,271 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.7.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,274 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.8.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,276 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.9.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,279 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.10.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,282 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.11.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,284 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.12.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,287 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.13.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,290 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.14.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,292 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.15.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,295 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.16.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,298 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.17.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,300 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.18.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,303 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.19.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,306 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.20.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,309 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.21.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,311 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.22.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,314 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.0.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,319 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.1.conv2 is upgraded to version 2.
+2025-06-10 12:03:05,322 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.2.conv2 is upgraded to version 2.
+[                                                  ] 0/81, elapsed: 0s, ETA:Traceback (most recent call last):
+  File "./tools/test.py", line 262, in <module>
+    main()
+  File "./tools/test.py", line 231, in main
+    outputs = custom_multi_gpu_test(model, data_loader, args.tmpdir,
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/apis/test.py", line 90, in custom_multi_gpu_test
+    result = model(return_loss=False, rescale=True, **data)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/nn/parallel/distributed.py", line 1156, in forward
+    output = self._run_ddp_forward(*inputs, **kwargs)
+  File "/home/jovyan/mmcv/mmcv/parallel/distributed.py", line 165, in _run_ddp_forward
+    return module_to_run(*inputs[0], **kwargs[0])  # type: ignore
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/detectors/uniad_e2e.py", line 83, in forward
+    return self.forward_test(**kwargs)
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/detectors/uniad_e2e.py", line 297, in forward_test
+    result_track = self.simple_test_track(img, points,l2g_t, l2g_r_mat, img_metas, timestamp)
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/detectors/uniad_track.py", line 973, in simple_test_track
+    self.scene_token = img_metas[0]["scene_token"]
+KeyError: 0
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 100078) of binary: /opt/conda/envs/uniad/bin/python
+Traceback (most recent call last):
+  File "/opt/conda/envs/uniad/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/opt/conda/envs/uniad/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 798, in <module>
+    main()
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 346, in wrapper
+    return f(*args, **kwargs)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 794, in main
+    run(args)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 785, in run
+    elastic_launch(
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 134, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 250, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+./tools/test.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-06-10_12:03:17
+  host      : jupyter-a-2edjaber2
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 100078)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

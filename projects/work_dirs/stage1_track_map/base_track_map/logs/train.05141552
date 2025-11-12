@@ -1,0 +1,57 @@
+No CUDA runtime is found, using CUDA_HOME='/usr/local/cuda-11.8/'
+Traceback (most recent call last):
+  File "./tools/train.py", line 20, in <module>
+    from mmdet3d.datasets import build_dataset
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/mmdet3d/datasets/__init__.py", line 4, in <module>
+    from .custom_3d import Custom3DDataset
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/mmdet3d/datasets/custom_3d.py", line 10, in <module>
+    from ..core.bbox import get_box_type
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/mmdet3d/core/__init__.py", line 4, in <module>
+    from .evaluation import *  # noqa: F401, F403
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/mmdet3d/core/evaluation/__init__.py", line 4, in <module>
+    from .kitti_utils import kitti_eval, kitti_eval_coco_style
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/mmdet3d/core/evaluation/kitti_utils/__init__.py", line 2, in <module>
+    from .eval import kitti_eval, kitti_eval_coco_style
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/mmdet3d/core/evaluation/kitti_utils/eval.py", line 5, in <module>
+    import numba
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/numba/__init__.py", line 43, in <module>
+    from numba.np.ufunc import (vectorize, guvectorize, threading_layer,
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/numba/np/ufunc/__init__.py", line 3, in <module>
+    from numba.np.ufunc.decorators import Vectorize, GUVectorize, vectorize, guvectorize
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/numba/np/ufunc/decorators.py", line 3, in <module>
+    from numba.np.ufunc import _internal
+SystemError: initialization of _internal failed without raising an exception
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 37659) of binary: /opt/conda/envs/uniad/bin/python
+Traceback (most recent call last):
+  File "/opt/conda/envs/uniad/lib/python3.8/runpy.py", line 194, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/opt/conda/envs/uniad/lib/python3.8/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 798, in <module>
+    main()
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 346, in wrapper
+    return f(*args, **kwargs)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 794, in main
+    run(args)
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/run.py", line 785, in run
+    elastic_launch(
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 134, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/opt/conda/envs/uniad/lib/python3.8/site-packages/torch/distributed/launcher/api.py", line 250, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+./tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-05-14_15:52:40
+  host      : jupyter-a-2edjaber2
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 37659)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

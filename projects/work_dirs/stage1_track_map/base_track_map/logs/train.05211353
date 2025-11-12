@@ -1,0 +1,65 @@
+Traceback (most recent call last):
+  File "/home/jovyan/mmcv/mmcv/utils/config.py", line 103, in _validate_py_syntax
+    ast.parse(content)
+  File "/opt/conda/envs/uniad/lib/python3.9/ast.py", line 50, in parse
+    return compile(source, filename, mode, flags,
+  File "<unknown>", line 600
+    "gt_occ_img_is_valid"8
+                         ^
+SyntaxError: invalid syntax
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/jovyan/UniAD/./tools/train.py", line 257, in <module>
+    main()
+  File "/home/jovyan/UniAD/./tools/train.py", line 103, in main
+    cfg = Config.fromfile(args.config)
+  File "/home/jovyan/mmcv/mmcv/utils/config.py", line 340, in fromfile
+    cfg_dict, cfg_text = Config._file2dict(filename,
+  File "/home/jovyan/mmcv/mmcv/utils/config.py", line 207, in _file2dict
+    Config._validate_py_syntax(filename)
+  File "/home/jovyan/mmcv/mmcv/utils/config.py", line 105, in _validate_py_syntax
+    raise SyntaxError('There are syntax errors in config '
+SyntaxError: There are syntax errors in config file /home/jovyan/UniAD/projects/configs/stage1_track_map/base_track_map.py: invalid syntax (<unknown>, line 600)
+Exception ignored in: <function _TemporaryFileCloser.__del__ at 0x786ac786c310>
+Traceback (most recent call last):
+  File "/opt/conda/envs/uniad/lib/python3.9/tempfile.py", line 461, in __del__
+    self.close()
+  File "/opt/conda/envs/uniad/lib/python3.9/tempfile.py", line 457, in close
+    unlink(self.name)
+FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmpajojs2_8/tmp59ypa2fq.py'
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 283496) of binary: /opt/conda/envs/uniad/bin/python
+Traceback (most recent call last):
+  File "/opt/conda/envs/uniad/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/opt/conda/envs/uniad/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/run.py", line 798, in <module>
+    main()
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 346, in wrapper
+    return f(*args, **kwargs)
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/run.py", line 794, in main
+    run(args)
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/run.py", line 785, in run
+    elastic_launch(
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/launcher/api.py", line 134, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/launcher/api.py", line 250, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+./tools/train.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-05-21_13:53:41
+  host      : jupyter-a-2edjaber2
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 283496)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

@@ -1,0 +1,265 @@
+projects.mmdet3d_plugin
+======
+Loading NuScenes tables for version v1.0-mini...
+23 category,
+8 attribute,
+4 visibility,
+911 instance,
+12 sensor,
+120 calibrated_sensor,
+31206 ego_pose,
+8 log,
+10 scene,
+404 sample,
+31206 sample_data,
+18538 sample_annotation,
+4 map,
+Done loading in 0.702 seconds.
+======
+Reverse indexing ...
+Done reverse indexing in 0.1 seconds.
+======
+load checkpoint from local path: ./projects/work_dirs/stage1_track_map/base_track_map/latest.pth
+2025-05-22 12:00:48,931 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.0.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,934 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.1.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,937 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.2.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,939 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.3.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,941 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.4.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,944 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.5.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,946 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.6.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,949 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.7.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,951 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.8.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,954 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.9.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,956 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.10.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,958 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.11.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,961 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.12.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,963 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.13.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,966 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.14.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,968 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.15.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,971 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.16.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,973 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.17.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,976 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.18.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,979 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.19.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,982 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.20.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,984 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.21.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,987 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.22.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,989 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.0.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,994 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.1.conv2 is upgraded to version 2.
+2025-05-22 12:00:48,997 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.2.conv2 is upgraded to version 2.
+[                                                  ] 0/81, elapsed: 0s, ETA:2025-05-22 12:00:52,041 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-22 12:00:52,056 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-22 12:00:52,074 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-22 12:00:52,084 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-22 12:00:52,088 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-22 12:00:52,101 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-22 12:00:52,116 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-22 12:00:52,133 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+[{'filename': ['./data/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151603512404.jpg', './data/nuscenes/samples/CAM_FRONT_RIGHT/n008-2018-08-01-15-16-36-0400__CAM_FRONT_RIGHT__1533151603520482.jpg', './data/nuscenes/samples/CAM_FRONT_LEFT/n008-2018-08-01-15-16-36-0400__CAM_FRONT_LEFT__1533151603504799.jpg', './data/nuscenes/samples/CAM_BACK/n008-2018-08-01-15-16-36-0400__CAM_BACK__1533151603537558.jpg', './data/nuscenes/samples/CAM_BACK_LEFT/n008-2018-08-01-15-16-36-0400__CAM_BACK_LEFT__1533151603547405.jpg', './data/nuscenes/samples/CAM_BACK_RIGHT/n008-2018-08-01-15-16-36-0400__CAM_BACK_RIGHT__1533151603528113.jpg'], 'ori_shape': [(900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3)], 'img_shape': [(928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3)], 'lidar2img': [array([[ 1.24298977e+03,  8.40649523e+02,  3.27625534e+01,
+        -3.54351139e+02],
+       [-1.82012609e+01,  5.36798564e+02, -1.22553754e+03,
+        -6.44707879e+02],
+       [-1.17025046e-02,  9.98471159e-01,  5.40221896e-02,
+        -4.25203639e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 1.36494654e+03, -6.19264860e+02, -4.03391641e+01,
+        -4.61642859e+02],
+       [ 3.79462336e+02,  3.20307276e+02, -1.23979473e+03,
+        -6.92556280e+02],
+       [ 8.43406855e-01,  5.36312055e-01,  3.21598489e-02,
+        -6.10371854e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 3.23698342e+01,  1.50315427e+03,  7.76231827e+01,
+        -3.02437885e+02],
+       [-3.89320197e+02,  3.20441551e+02, -1.23745300e+03,
+        -6.79424755e+02],
+       [-8.23415292e-01,  5.65940098e-01,  4.12196894e-02,
+        -5.29677094e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[-8.03982245e+02, -8.50723862e+02, -2.64376631e+01,
+        -8.70795988e+02],
+       [-1.08232816e+01, -4.45285963e+02, -8.14897443e+02,
+        -7.08684241e+02],
+       [-8.33350064e-03, -9.99200442e-01, -3.91028008e-02,
+        -1.01645350e+00],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[-1.18656611e+03,  9.23261441e+02,  5.32641592e+01,
+        -6.25341190e+02],
+       [-4.62625515e+02, -1.02540587e+02, -1.25247717e+03,
+        -5.61828455e+02],
+       [-9.47586752e-01, -3.19482867e-01,  3.16948959e-03,
+        -4.32527296e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 2.85189233e+02, -1.46927652e+03, -5.95634293e+01,
+        -2.72600319e+02],
+       [ 4.44736043e+02, -1.22825702e+02, -1.25039267e+03,
+        -5.88246117e+02],
+       [ 9.24052925e-01, -3.82246554e-01, -3.70989150e-03,
+        -4.64645142e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]])], 'pad_shape': [(928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3)], 'scale_factor': 1.0, 'flip': False, 'pcd_horizontal_flip': False, 'pcd_vertical_flip': False, 'box_mode_3d': <Box3DMode.LIDAR: 0>, 'box_type_3d': <class 'mmdet3d.core.bbox.structures.lidar_box3d.LiDARInstance3DBoxes'>, 'img_norm_cfg': {'mean': array([103.53 , 116.28 , 123.675], dtype=float32), 'std': array([1., 1., 1.], dtype=float32), 'to_rgb': False}, 'sample_idx': '3e8750f331d7499e9b5123e9eb70f2e2', 'prev_idx': '', 'next_idx': '3950bd41f74548429c0f7700ff3d8269', 'pcd_scale_factor': 1.0, 'pts_filename': './data/nuscenes/samples/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151603547590.pcd.bin', 'scene_token': 'fcbccedd61424f1b85dcbf8f897f9754', 'can_bus': array([ 6.00120214e+02,  1.64749078e+03,  0.00000000e+00, -9.68669702e-01,
+       -9.68669702e-01, -9.68669702e-01, -9.68669702e-01,  0.00000000e+00,
+        0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+        0.00000000e+00,  0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+        5.78155401e+00,  3.31258644e+02])}]
+2025-05-22 12:00:53,079 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-22 12:00:53,089 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-22 12:00:53,114 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-22 12:00:53,130 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-22 12:00:53,133 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-22 12:00:53,148 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-22 12:00:53,179 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-22 12:00:53,200 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-22 12:00:53,887 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-22 12:00:53,899 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-22 12:00:53,925 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-22 12:00:53,942 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+[                                                  ] 1/81, 0.2 task/s, elapsed: 5s, ETA:   372s[{'filename': ['./data/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151604012404.jpg', './data/nuscenes/samples/CAM_FRONT_RIGHT/n008-2018-08-01-15-16-36-0400__CAM_FRONT_RIGHT__1533151604020482.jpg', './data/nuscenes/samples/CAM_FRONT_LEFT/n008-2018-08-01-15-16-36-0400__CAM_FRONT_LEFT__1533151604004799.jpg', './data/nuscenes/samples/CAM_BACK/n008-2018-08-01-15-16-36-0400__CAM_BACK__1533151604037558.jpg', './data/nuscenes/samples/CAM_BACK_LEFT/n008-2018-08-01-15-16-36-0400__CAM_BACK_LEFT__1533151604047405.jpg', './data/nuscenes/samples/CAM_BACK_RIGHT/n008-2018-08-01-15-16-36-0400__CAM_BACK_RIGHT__1533151604028370.jpg'], 'ori_shape': [(900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3)], 'img_shape': [(928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3)], 'lidar2img': [array([[ 1.24260095e+03,  8.41158373e+02,  3.44099656e+01,
+        -3.60446564e+02],
+       [-1.72116587e+01,  5.37393665e+02, -1.22529101e+03,
+        -6.49151089e+02],
+       [-1.21784540e-02,  9.98439428e-01,  5.45013163e-02,
+        -4.36208813e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 1.36511796e+03, -6.18946764e+02, -3.94097576e+01,
+        -4.53496105e+02],
+       [ 3.80496015e+02,  3.20964153e+02, -1.23930795e+03,
+        -6.93174459e+02],
+       [ 8.43260017e-01,  5.36482073e-01,  3.31591610e-02,
+        -6.13056247e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 3.12748132e+01,  1.50313516e+03,  7.84379369e+01,
+        -3.21905372e+02],
+       [-3.88183334e+02,  3.20822584e+02, -1.23771140e+03,
+        -6.82989400e+02],
+       [-8.23839985e-01,  5.65365582e-01,  4.06132648e-02,
+        -5.39402644e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[-8.03896879e+02, -8.50791260e+02, -2.68613116e+01,
+        -8.70825209e+02],
+       [-1.04574831e+01, -4.45189826e+02, -8.14954743e+02,
+        -7.08229549e+02],
+       [-8.23008681e-03, -9.99196504e-01, -3.92251416e-02,
+        -1.01566869e+00],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[-1.18653875e+03,  9.23297097e+02,  5.32555561e+01,
+        -6.21690447e+02],
+       [-4.62550223e+02, -1.02435733e+02, -1.25251356e+03,
+        -5.62368190e+02],
+       [-9.47597573e-01, -3.19451577e-01,  3.08712739e-03,
+        -4.33616297e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 2.85450249e+02, -1.46921973e+03, -5.97137421e+01,
+        -2.61560697e+02],
+       [ 4.45667655e+02, -1.22454517e+02, -1.25009734e+03,
+        -5.85809178e+02],
+       [ 9.24111984e-01, -3.82108958e-01, -3.12805665e-03,
+        -4.60392010e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]])], 'pad_shape': [(928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3)], 'scale_factor': 1.0, 'flip': False, 'pcd_horizontal_flip': False, 'pcd_vertical_flip': False, 'box_mode_3d': <Box3DMode.LIDAR: 0>, 'box_type_3d': <class 'mmdet3d.core.bbox.structures.lidar_box3d.LiDARInstance3DBoxes'>, 'img_norm_cfg': {'mean': array([103.53 , 116.28 , 123.675], dtype=float32), 'std': array([1., 1., 1.], dtype=float32), 'to_rgb': False}, 'sample_idx': '3950bd41f74548429c0f7700ff3d8269', 'prev_idx': '3e8750f331d7499e9b5123e9eb70f2e2', 'next_idx': 'c5f58c19249d4137ae063b0e9ecd8b8e', 'pcd_scale_factor': 1.0, 'pts_filename': './data/nuscenes/samples/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151604048025.pcd.bin', 'scene_token': 'fcbccedd61424f1b85dcbf8f897f9754', 'can_bus': array([ 3.70570648, -2.10378577,  0.        , -0.96638835, -0.96638835,
+       -0.96638835, -0.96638835,  0.        ,  0.        ,  0.        ,
+        0.        ,  0.        ,  0.        ,  0.        ,  0.        ,
+        0.        ,  5.76348427, -1.03531961])}]
+2025-05-22 12:00:54,531 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-22 12:00:54,546 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-22 12:00:54,580 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-22 12:00:54,605 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+[>                                                 ] 2/81, 0.4 task/s, elapsed: 6s, ETA:   218s[{'filename': ['./data/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151604512404.jpg', './data/nuscenes/samples/CAM_FRONT_RIGHT/n008-2018-08-01-15-16-36-0400__CAM_FRONT_RIGHT__1533151604520482.jpg', './data/nuscenes/samples/CAM_FRONT_LEFT/n008-2018-08-01-15-16-36-0400__CAM_FRONT_LEFT__1533151604504799.jpg', './data/nuscenes/samples/CAM_BACK/n008-2018-08-01-15-16-36-0400__CAM_BACK__1533151604537558.jpg', './data/nuscenes/samples/CAM_BACK_LEFT/n008-2018-08-01-15-16-36-0400__CAM_BACK_LEFT__1533151604547405.jpg', './data/nuscenes/samples/CAM_BACK_RIGHT/n008-2018-08-01-15-16-36-0400__CAM_BACK_RIGHT__1533151604528113.jpg'], 'ori_shape': [(900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3)], 'img_shape': [(928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3)], 'lidar2img': [array([[ 1.24226683e+03,  8.41649429e+02,  3.44667033e+01,
+        -3.55171372e+02],
+       [-1.72527779e+01,  5.37219685e+02, -1.22536672e+03,
+        -6.45398507e+02],
+       [-1.25768144e-02,  9.98442012e-01,  5.43633383e-02,
+        -4.28792161e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 1.36533665e+03, -6.18468720e+02, -3.93388101e+01,
+        -4.59161381e+02],
+       [ 3.80447301e+02,  3.21095860e+02, -1.23928879e+03,
+        -6.91232333e+02],
+       [ 8.43070387e-01,  5.36777384e-01,  3.32018426e-02,
+        -6.09714569e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 3.06477583e+01,  1.50316837e+03,  7.80480611e+01,
+        -3.12086422e+02],
+       [-3.88043312e+02,  3.20338474e+02, -1.23788069e+03,
+        -6.80882591e+02],
+       [-8.24078173e-01,  5.65041891e-01,  4.02843207e-02,
+        -5.35067645e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[-8.03783861e+02, -8.50891996e+02, -2.70519136e+01,
+        -8.72799096e+02],
+       [-1.04074499e+01, -4.44999903e+02, -8.15059105e+02,
+        -7.09252491e+02],
+       [-8.09745037e-03, -9.99188356e-01, -3.94595969e-02,
+        -1.01836906e+00],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[-1.18651228e+03,  9.23329900e+02,  5.32766602e+01,
+        -6.22181311e+02],
+       [-4.62558964e+02, -1.02401461e+02, -1.25251313e+03,
+        -5.62105898e+02],
+       [-9.47606632e-01, -3.19424713e-01,  3.08614988e-03,
+        -4.33192210e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 2.85839731e+02, -1.46913060e+03, -6.00427357e+01,
+        -2.73128215e+02],
+       [ 4.45719630e+02, -1.22052891e+02, -1.25011809e+03,
+        -5.86994927e+02],
+       [ 9.24213055e-01, -3.81863834e-01, -3.20023987e-03,
+        -4.63930291e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]])], 'pad_shape': [(928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3)], 'scale_factor': 1.0, 'flip': False, 'pcd_horizontal_flip': False, 'pcd_vertical_flip': False, 'box_mode_3d': <Box3DMode.LIDAR: 0>, 'box_type_3d': <class 'mmdet3d.core.bbox.structures.lidar_box3d.LiDARInstance3DBoxes'>, 'img_norm_cfg': {'mean': array([103.53 , 116.28 , 123.675], dtype=float32), 'std': array([1., 1., 1.], dtype=float32), 'to_rgb': False}, 'sample_idx': 'c5f58c19249d4137ae063b0e9ecd8b8e', 'prev_idx': '3950bd41f74548429c0f7700ff3d8269', 'next_idx': '700c1a25559b4433be532de3475e58a9', 'pcd_scale_factor': 1.0, 'pts_filename': './data/nuscenes/samples/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151604547893.pcd.bin', 'scene_token': 'fcbccedd61424f1b85dcbf8f897f9754', 'can_bus': array([ 3.62820587, -2.17206827,  0.        , -0.96275183, -0.96275183,
+       -0.96275183, -0.96275183,  0.        ,  0.        ,  0.        ,
+        0.        ,  0.        ,  0.        ,  0.        ,  0.        ,
+        0.        ,  5.73601263, -1.5740092 ])}]
+2025-05-22 12:00:55,406 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-22 12:00:55,419 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-22 12:00:55,445 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-22 12:00:55,462 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+[>                                                 ] 3/81, 0.5 task/s, elapsed: 6s, ETA:   166s[{'filename': ['./data/nuscenes/samples/CAM_FRONT/n008-2018-08-01-15-16-36-0400__CAM_FRONT__1533151605012404.jpg', './data/nuscenes/samples/CAM_FRONT_RIGHT/n008-2018-08-01-15-16-36-0400__CAM_FRONT_RIGHT__1533151605020482.jpg', './data/nuscenes/samples/CAM_FRONT_LEFT/n008-2018-08-01-15-16-36-0400__CAM_FRONT_LEFT__1533151605004799.jpg', './data/nuscenes/samples/CAM_BACK/n008-2018-08-01-15-16-36-0400__CAM_BACK__1533151605037558.jpg', './data/nuscenes/samples/CAM_BACK_LEFT/n008-2018-08-01-15-16-36-0400__CAM_BACK_LEFT__1533151605047405.jpg', './data/nuscenes/samples/CAM_BACK_RIGHT/n008-2018-08-01-15-16-36-0400__CAM_BACK_RIGHT__1533151605028113.jpg'], 'ori_shape': [(900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3), (900, 1600, 3)], 'img_shape': [(928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3)], 'lidar2img': [array([[ 1.24169675e+03,  8.42470044e+02,  3.49569366e+01,
+        -3.58830335e+02],
+       [-1.74894284e+01,  5.37737006e+02, -1.22513643e+03,
+        -6.53528450e+02],
+       [-1.32541195e-02,  9.98409758e-01,  5.47930960e-02,
+        -4.35578125e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 1.36566697e+03, -6.17732633e+02, -3.94384279e+01,
+        -4.53469880e+02],
+       [ 3.80367883e+02,  3.21697778e+02, -1.23915706e+03,
+        -6.96252686e+02],
+       [ 8.42783477e-01,  5.37213150e-01,  3.34371380e-02,
+        -6.12182125e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 2.94470256e+01,  1.50315025e+03,  7.88550512e+01,
+        -3.22146742e+02],
+       [-3.88138521e+02,  3.20692428e+02, -1.23775918e+03,
+        -6.89362291e+02],
+       [-8.24530660e-01,  5.64367371e-01,  4.04803745e-02,
+        -5.40613604e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[-8.03619137e+02, -8.51048000e+02, -2.70384186e+01,
+        -8.70080725e+02],
+       [-1.03191545e+01, -4.45016903e+02, -8.15050946e+02,
+        -7.08548564e+02],
+       [-7.90401394e-03, -9.99190630e-01, -3.94412349e-02,
+        -1.01479209e+00],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[-1.18666081e+03,  9.23139991e+02,  5.32594984e+01,
+        -6.23766771e+02],
+       [-4.62530887e+02, -1.02483934e+02, -1.25251675e+03,
+        -5.62236766e+02],
+       [-9.47555430e-01, -3.19576632e-01,  3.07945382e-03,
+        -4.33338544e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]]), array([[ 2.86398178e+02, -1.46901665e+03, -6.01693635e+01,
+        -2.64865853e+02],
+       [ 4.45807698e+02, -1.21768138e+02, -1.25011445e+03,
+        -5.88536263e+02],
+       [ 9.24357732e-01, -3.81513451e-01, -3.20465781e-03,
+        -4.61032617e-01],
+       [ 0.00000000e+00,  0.00000000e+00,  0.00000000e+00,
+         1.00000000e+00]])], 'pad_shape': [(928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3), (928, 1600, 3)], 'scale_factor': 1.0, 'flip': False, 'pcd_horizontal_flip': False, 'pcd_vertical_flip': False, 'box_mode_3d': <Box3DMode.LIDAR: 0>, 'box_type_3d': <class 'mmdet3d.core.bbox.structures.lidar_box3d.LiDARInstance3DBoxes'>, 'img_norm_cfg': {'mean': array([103.53 , 116.28 , 123.675], dtype=float32), 'std': array([1., 1., 1.], dtype=float32), 'to_rgb': False}, 'sample_idx': '700c1a25559b4433be532de3475e58a9', 'prev_idx': 'c5f58c19249d4137ae063b0e9ecd8b8e', 'next_idx': '747aa46b9a4641fe90db05d97db2acea', 'pcd_scale_factor': 1.0, 'pts_filename': './data/nuscenes/samples/LIDAR_TOP/n008-2018-08-01-15-16-36-0400__LIDAR_TOP__1533151605047769.pcd.bin', 'scene_token': 'fcbccedd61424f1b85dcbf8f897f9754', 'can_bus': array([ 3.52555235, -2.23550291,  0.        , -0.95861266, -0.95861266,
+       -0.95861266, -0.95861266,  0.        ,  0.        ,  0.        ,
+        0.        ,  0.        ,  0.        ,  0.        ,  0.        ,
+        0.        ,  5.70680196, -1.67364784])}]
+2025-05-22 12:00:56,262 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-22 12:00:56,275 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-22 12:00:56,301 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-22 12:00:56,318 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209

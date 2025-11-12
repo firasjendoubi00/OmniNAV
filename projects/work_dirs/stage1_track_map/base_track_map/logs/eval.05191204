@@ -1,0 +1,169 @@
+projects.mmdet3d_plugin
+======
+Loading NuScenes tables for version v1.0-mini...
+23 category,
+8 attribute,
+4 visibility,
+911 instance,
+12 sensor,
+120 calibrated_sensor,
+31206 ego_pose,
+8 log,
+10 scene,
+404 sample,
+31206 sample_data,
+18538 sample_annotation,
+4 map,
+Done loading in 1.064 seconds.
+======
+Reverse indexing ...
+Done reverse indexing in 0.1 seconds.
+======
+load checkpoint from local path: ./projects/work_dirs/stage1_track_map/base_track_map/latest.pth
+2025-05-19 12:04:32,205 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.0.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,208 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.1.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,211 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.2.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,213 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.3.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,216 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.4.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,218 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.5.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,221 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.6.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,223 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.7.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,226 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.8.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,228 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.9.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,231 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.10.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,233 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.11.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,235 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.12.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,238 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.13.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,240 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.14.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,243 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.15.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,245 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.16.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,248 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.17.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,250 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.18.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,253 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.19.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,255 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.20.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,257 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.21.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,260 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.22.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,263 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.0.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,267 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.1.conv2 is upgraded to version 2.
+2025-05-19 12:04:32,270 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.2.conv2 is upgraded to version 2.
+[                                                  ] 0/81, elapsed: 0s, ETA:2025-05-19 12:04:35,581 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:35,581 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:35,589 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:35,596 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:35,600 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:35,600 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:35,600 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:35,608 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:35,611 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:35,608 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:35,617 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:35,613 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:35,618 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:35,628 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:35,632 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:35,634 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:35,635 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:35,636 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:35,653 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:35,653 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:35,653 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:35,656 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:35,658 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:35,666 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:35,670 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:35,670 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:35,676 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:35,676 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:35,680 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:35,691 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:35,692 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:35,695 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:36,801 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:36,815 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:36,842 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:36,866 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:36,890 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:36,905 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:36,931 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:36,937 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:36,945 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:36,958 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:36,973 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:36,982 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:36,990 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:36,997 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:37,019 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:37,030 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:37,031 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:37,035 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+tensor([1.5332e+09], device='cuda:0', dtype=torch.float64)
+2025-05-19 12:04:37,049 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:37,051 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:37,055 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:37,063 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:37,074 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:37,086 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:37,092 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:37,107 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:37,145 - shapely.geos - INFO - Self-intersection at or near point 471.98647224679792 1711.8705119768197
+2025-05-19 12:04:37,155 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:37,167 - shapely.geos - INFO - Self-intersection at or near point 1070.4578478045039 1612.8333503895974
+2025-05-19 12:04:37,185 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+2025-05-19 12:04:37,206 - shapely.geos - INFO - Self-intersection at or near point 1147.8004993016441 1404.4814343572746
+2025-05-19 12:04:37,232 - shapely.geos - INFO - Self-intersection at or near point 1942.7006727221749 863.01771240972209
+Traceback (most recent call last):
+  File "/home/jovyan/UniAD/./tools/test.py", line 262, in <module>
+    main()
+  File "/home/jovyan/UniAD/./tools/test.py", line 231, in main
+    outputs = custom_multi_gpu_test(model, data_loader, args.tmpdir,
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/apis/test.py", line 90, in custom_multi_gpu_test
+    result = model(return_loss=False, rescale=True, **data)
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/nn/parallel/distributed.py", line 1156, in forward
+    output = self._run_ddp_forward(*inputs, **kwargs)
+  File "/home/jovyan/mmcv/mmcv/parallel/distributed.py", line 165, in _run_ddp_forward
+    return module_to_run(*inputs[0], **kwargs[0])  # type: ignore
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/nn/modules/module.py", line 1501, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/detectors/uniad_e2e.py", line 83, in forward
+    return self.forward_test(**kwargs)
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/detectors/uniad_e2e.py", line 296, in forward_test
+    result_track = self.simple_test_track(img, l2g_t, l2g_r_mat, img_metas, timestamp)
+  File "/home/jovyan/UniAD/projects/mmdet3d_plugin/uniad/detectors/uniad_track.py", line 818, in simple_test_track
+    self.scene_token = img_metas[0]["scene_token"]
+IndexError: too many indices for tensor of dimension 0
+ERROR:torch.distributed.elastic.multiprocessing.api:failed (exitcode: 1) local_rank: 0 (pid: 190805) of binary: /opt/conda/envs/uniad/bin/python
+Traceback (most recent call last):
+  File "/opt/conda/envs/uniad/lib/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/opt/conda/envs/uniad/lib/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/run.py", line 798, in <module>
+    main()
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/elastic/multiprocessing/errors/__init__.py", line 346, in wrapper
+    return f(*args, **kwargs)
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/run.py", line 794, in main
+    run(args)
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/run.py", line 785, in run
+    elastic_launch(
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/launcher/api.py", line 134, in __call__
+    return launch_agent(self._config, self._entrypoint, list(args))
+  File "/opt/conda/envs/uniad/lib/python3.9/site-packages/torch/distributed/launcher/api.py", line 250, in launch_agent
+    raise ChildFailedError(
+torch.distributed.elastic.multiprocessing.errors.ChildFailedError: 
+============================================================
+./tools/test.py FAILED
+------------------------------------------------------------
+Failures:
+  <NO_OTHER_FAILURES>
+------------------------------------------------------------
+Root Cause (first observed failure):
+[0]:
+  time      : 2025-05-19_12:04:45
+  host      : jupyter-a-2edjaber2
+  rank      : 0 (local_rank: 0)
+  exitcode  : 1 (pid: 190805)
+  error_file: <N/A>
+  traceback : To enable traceback see: https://pytorch.org/docs/stable/elastic/errors.html
+============================================================

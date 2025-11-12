@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "/opt/conda/envs/uniad2/lib/python3.9/runpy.py", line 188, in _run_module_as_main
+    mod_name, mod_spec, code = _get_module_details(mod_name, _Error)
+  File "/opt/conda/envs/uniad2/lib/python3.9/runpy.py", line 111, in _get_module_details
+    __import__(pkg_name)
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/__init__.py", line 1465, in <module>
+    from . import _meta_registrations
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_meta_registrations.py", line 7, in <module>
+    from torch._decomp import _add_op_to_registry, global_decomposition_table, meta_table
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_decomp/__init__.py", line 169, in <module>
+    import torch._decomp.decompositions
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_decomp/decompositions.py", line 10, in <module>
+    import torch._prims as prims
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_prims/__init__.py", line 33, in <module>
+    from torch._subclasses.fake_tensor import FakeTensor, FakeTensorMode
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_subclasses/__init__.py", line 3, in <module>
+    from torch._subclasses.fake_tensor import (
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_subclasses/fake_tensor.py", line 13, in <module>
+    from torch._guards import Source
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/torch/_guards.py", line 14, in <module>
+    import sympy  # type: ignore[import]
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/sympy/__init__.py", line 30, in <module>
+    from sympy.core.cache import lazy_function
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/sympy/core/__init__.py", line 9, in <module>
+    from .expr import Expr, AtomicExpr, UnevaluatedExpr
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/sympy/core/expr.py", line 11, in <module>
+    from .evalf import EvalfMixin, pure_complex, DEFAULT_MAXPREC
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/sympy/core/evalf.py", line 27, in <module>
+    from sympy.external.gmpy import SYMPY_INTS
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/sympy/external/gmpy.py", line 9, in <module>
+    from .pythonmpq import PythonMPQ
+  File "/opt/conda/envs/uniad2/lib/python3.9/site-packages/sympy/external/pythonmpq.py", line 36, in <module>
+    from fractions import Fraction
+  File "/opt/conda/envs/uniad2/lib/python3.9/fractions.py", line 12
+    import gcd from fractions
+               ^
+SyntaxError: invalid syntax

@@ -1,0 +1,395 @@
+projects.mmdet3d_plugin
+======
+Loading NuScenes tables for version v1.0-mini...
+23 category,
+8 attribute,
+4 visibility,
+911 instance,
+12 sensor,
+120 calibrated_sensor,
+31206 ego_pose,
+8 log,
+10 scene,
+404 sample,
+31206 sample_data,
+18538 sample_annotation,
+4 map,
+Done loading in 0.364 seconds.
+======
+Reverse indexing ...
+Done reverse indexing in 0.1 seconds.
+======
+load checkpoint from local path: ./projects/work_dirs/stage1_track_map/base_track_map/latest.pth
+2025-06-26 22:28:01,538 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.0.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,542 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.1.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,544 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.2.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,547 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.3.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,550 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.4.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,552 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.5.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,555 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.6.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,557 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.7.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,560 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.8.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,562 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.9.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,565 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.10.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,568 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.11.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,570 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.12.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,573 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.13.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,575 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.14.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,578 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.15.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,581 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.16.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,583 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.17.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,586 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.18.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,588 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.19.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,591 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.20.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,593 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.21.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,596 - root - INFO - ModulatedDeformConvPack img_backbone.layer3.22.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,599 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.0.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,604 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.1.conv2 is upgraded to version 2.
+2025-06-26 22:28:01,607 - root - INFO - ModulatedDeformConvPack img_backbone.layer4.2.conv2 is upgraded to version 2.
+[                                                  ] 0/81, elapsed: 0s, ETA:[INFO] Saved: bev_feat_batch0.png
+[                                                  ] 1/81, 0.2 task/s, elapsed: 4s, ETA:   348s[INFO] Saved: bev_feat_batch0.png
+[>                                                 ] 2/81, 0.4 task/s, elapsed: 6s, ETA:   218s[INFO] Saved: bev_feat_batch0.png
+[>                                                 ] 3/81, 0.5 task/s, elapsed: 7s, ETA:   173s[INFO] Saved: bev_feat_batch0.png
+[>>                                                ] 4/81, 0.5 task/s, elapsed: 8s, ETA:   151s[INFO] Saved: bev_feat_batch0.png
+[>>>                                               ] 5/81, 0.6 task/s, elapsed: 9s, ETA:   137s[INFO] Saved: bev_feat_batch0.png
+[>>>                                               ] 6/81, 0.6 task/s, elapsed: 11s, ETA:   132s[INFO] Saved: bev_feat_batch0.png
+[>>>>                                              ] 7/81, 0.6 task/s, elapsed: 12s, ETA:   124s[INFO] Saved: bev_feat_batch0.png
+[>>>>                                              ] 8/81, 0.6 task/s, elapsed: 13s, ETA:   118s[INFO] Saved: bev_feat_batch0.png
+[>>>>>                                             ] 9/81, 0.6 task/s, elapsed: 14s, ETA:   112s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>                                            ] 10/81, 0.7 task/s, elapsed: 15s, ETA:   108s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>                                            ] 11/81, 0.7 task/s, elapsed: 16s, ETA:   104s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>                                           ] 12/81, 0.7 task/s, elapsed: 18s, ETA:   101s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>                                          ] 13/81, 0.7 task/s, elapsed: 19s, ETA:   100s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>                                          ] 14/81, 0.7 task/s, elapsed: 20s, ETA:    97s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>                                         ] 15/81, 0.7 task/s, elapsed: 22s, ETA:    95s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>                                         ] 16/81, 0.7 task/s, elapsed: 23s, ETA:    92s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>                                        ] 17/81, 0.7 task/s, elapsed: 24s, ETA:    90s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>                                       ] 18/81, 0.7 task/s, elapsed: 25s, ETA:    88s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>                                       ] 19/81, 0.7 task/s, elapsed: 26s, ETA:    86s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>                                      ] 20/81, 0.7 task/s, elapsed: 27s, ETA:    84s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>                                      ] 21/81, 0.7 task/s, elapsed: 29s, ETA:    83s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>                                     ] 22/81, 0.7 task/s, elapsed: 30s, ETA:    81s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>                                    ] 23/81, 0.7 task/s, elapsed: 31s, ETA:    79s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>                                    ] 24/81, 0.7 task/s, elapsed: 33s, ETA:    77s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>                                   ] 25/81, 0.7 task/s, elapsed: 34s, ETA:    76s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>                                  ] 26/81, 0.7 task/s, elapsed: 35s, ETA:    74s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>                                  ] 27/81, 0.7 task/s, elapsed: 36s, ETA:    72s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>                                 ] 28/81, 0.7 task/s, elapsed: 38s, ETA:    71s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>                                 ] 29/81, 0.7 task/s, elapsed: 39s, ETA:    70s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>                                ] 30/81, 0.7 task/s, elapsed: 40s, ETA:    68s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>                               ] 31/81, 0.8 task/s, elapsed: 41s, ETA:    66s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>                               ] 32/81, 0.8 task/s, elapsed: 42s, ETA:    65s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>                              ] 33/81, 0.8 task/s, elapsed: 44s, ETA:    63s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>                              ] 34/81, 0.8 task/s, elapsed: 45s, ETA:    62s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>                             ] 35/81, 0.8 task/s, elapsed: 46s, ETA:    61s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>                            ] 36/81, 0.8 task/s, elapsed: 47s, ETA:    59s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>                            ] 37/81, 0.8 task/s, elapsed: 49s, ETA:    58s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>                           ] 38/81, 0.8 task/s, elapsed: 50s, ETA:    56s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>                          ] 39/81, 0.8 task/s, elapsed: 51s, ETA:    55s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>                          ] 40/81, 0.8 task/s, elapsed: 52s, ETA:    54s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>                         ] 41/81, 0.8 task/s, elapsed: 53s, ETA:    52s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>                         ] 42/81, 0.8 task/s, elapsed: 55s, ETA:    51s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>                        ] 43/81, 0.8 task/s, elapsed: 56s, ETA:    50s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>                       ] 44/81, 0.8 task/s, elapsed: 57s, ETA:    48s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>                       ] 45/81, 0.8 task/s, elapsed: 58s, ETA:    47s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>                      ] 46/81, 0.8 task/s, elapsed: 60s, ETA:    45s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                     ] 47/81, 0.8 task/s, elapsed: 61s, ETA:    44s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                     ] 48/81, 0.8 task/s, elapsed: 62s, ETA:    43s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                    ] 49/81, 0.8 task/s, elapsed: 63s, ETA:    41s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                    ] 50/81, 0.8 task/s, elapsed: 65s, ETA:    40s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                   ] 51/81, 0.8 task/s, elapsed: 66s, ETA:    39s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                  ] 52/81, 0.8 task/s, elapsed: 67s, ETA:    37s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                  ] 53/81, 0.8 task/s, elapsed: 68s, ETA:    36s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                 ] 54/81, 0.8 task/s, elapsed: 69s, ETA:    35s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                 ] 55/81, 0.8 task/s, elapsed: 70s, ETA:    33s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                ] 56/81, 0.8 task/s, elapsed: 72s, ETA:    32s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>               ] 57/81, 0.8 task/s, elapsed: 73s, ETA:    31s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>               ] 58/81, 0.8 task/s, elapsed: 74s, ETA:    30s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>              ] 59/81, 0.8 task/s, elapsed: 76s, ETA:    28s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>             ] 60/81, 0.8 task/s, elapsed: 77s, ETA:    27s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>             ] 61/81, 0.8 task/s, elapsed: 78s, ETA:    26s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>            ] 62/81, 0.8 task/s, elapsed: 79s, ETA:    24s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>            ] 63/81, 0.8 task/s, elapsed: 80s, ETA:    23s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>           ] 64/81, 0.8 task/s, elapsed: 81s, ETA:    22s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>          ] 65/81, 0.8 task/s, elapsed: 83s, ETA:    20s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>          ] 66/81, 0.8 task/s, elapsed: 84s, ETA:    19s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>         ] 67/81, 0.8 task/s, elapsed: 85s, ETA:    18s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>         ] 68/81, 0.8 task/s, elapsed: 87s, ETA:    17s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>        ] 69/81, 0.8 task/s, elapsed: 88s, ETA:    15s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>       ] 70/81, 0.8 task/s, elapsed: 89s, ETA:    14s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>       ] 71/81, 0.8 task/s, elapsed: 90s, ETA:    13s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>      ] 72/81, 0.8 task/s, elapsed: 92s, ETA:    11s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 73/81, 0.8 task/s, elapsed: 93s, ETA:    10s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 74/81, 0.8 task/s, elapsed: 94s, ETA:     9s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 75/81, 0.8 task/s, elapsed: 95s, ETA:     8s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 76/81, 0.8 task/s, elapsed: 96s, ETA:     6s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 77/81, 0.8 task/s, elapsed: 98s, ETA:     5s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 78/81, 0.8 task/s, elapsed: 99s, ETA:     4s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 79/81, 0.8 task/s, elapsed: 100s, ETA:     3s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 80/81, 0.8 task/s, elapsed: 102s, ETA:     1s[INFO] Saved: bev_feat_batch0.png
+[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>] 81/81, 0.8 task/s, elapsed: 103s, ETA:     0s
+writing results to output/results.pkl
+Start to convert detection format...
+[                                                  ] 0/81, elapsed: 0s, ETA:[                                                  ] 1/81, 275.0 task/s, elapsed: 0s, ETA:     0s[>                                                 ] 2/81, 179.6 task/s, elapsed: 0s, ETA:     0s[>                                                 ] 3/81, 141.9 task/s, elapsed: 0s, ETA:     1s[>>                                                ] 4/81, 123.5 task/s, elapsed: 0s, ETA:     1s[>>>                                               ] 5/81, 110.6 task/s, elapsed: 0s, ETA:     1s[>>>                                               ] 6/81, 102.3 task/s, elapsed: 0s, ETA:     1s[>>>>                                              ] 7/81, 95.9 task/s, elapsed: 0s, ETA:     1s[>>>>                                              ] 8/81, 88.3 task/s, elapsed: 0s, ETA:     1s[>>>>>                                             ] 9/81, 82.2 task/s, elapsed: 0s, ETA:     1s[>>>>>>                                            ] 10/81, 76.7 task/s, elapsed: 0s, ETA:     1s[>>>>>>                                            ] 11/81, 72.6 task/s, elapsed: 0s, ETA:     1s[>>>>>>>                                           ] 12/81, 69.8 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>                                          ] 13/81, 67.9 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>                                          ] 14/81, 65.9 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>                                         ] 15/81, 64.7 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>                                         ] 16/81, 63.8 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>                                        ] 17/81, 63.0 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>>                                       ] 18/81, 62.1 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>>                                       ] 19/81, 61.2 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>>>                                      ] 20/81, 60.4 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>>>                                      ] 21/81, 59.7 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>>>>                                     ] 22/81, 59.2 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>>>>>                                    ] 23/81, 59.0 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>>>>>                                    ] 24/81, 58.8 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>>>>>>                                   ] 25/81, 58.6 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>>>>>>>                                  ] 26/81, 58.3 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>>>>>>>                                  ] 27/81, 58.2 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>>>>>>>>                                 ] 28/81, 58.1 task/s, elapsed: 0s, ETA:     1s[>>>>>>>>>>>>>>>>>                                 ] 29/81, 57.7 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>                                ] 30/81, 57.6 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>                               ] 31/81, 57.2 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>                               ] 32/81, 57.1 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>                              ] 33/81, 56.9 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>                              ] 34/81, 56.7 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>                             ] 35/81, 56.4 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>                            ] 36/81, 56.5 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>                            ] 37/81, 56.7 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>                           ] 38/81, 56.8 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>                          ] 39/81, 57.3 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>                          ] 40/81, 57.6 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>                         ] 41/81, 58.6 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>                         ] 42/81, 59.5 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>                        ] 43/81, 60.2 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>                       ] 44/81, 60.9 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>                       ] 45/81, 61.5 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>                      ] 46/81, 61.9 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                     ] 47/81, 62.2 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                     ] 48/81, 62.4 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                    ] 49/81, 62.5 task/s, elapsed: 1s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                    ] 50/81, 62.5 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                   ] 51/81, 62.3 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                  ] 52/81, 62.2 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                  ] 53/81, 62.0 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                 ] 54/81, 61.7 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                 ] 55/81, 61.5 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                ] 56/81, 61.1 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>               ] 57/81, 60.8 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>               ] 58/81, 60.3 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>              ] 59/81, 60.0 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>             ] 60/81, 59.7 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>             ] 61/81, 59.4 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>            ] 62/81, 59.2 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>            ] 63/81, 59.2 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>           ] 64/81, 59.2 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>          ] 65/81, 59.0 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>          ] 66/81, 58.8 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>         ] 67/81, 58.5 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>         ] 68/81, 58.3 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>        ] 69/81, 58.1 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>       ] 70/81, 57.8 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>       ] 71/81, 57.6 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>      ] 72/81, 57.3 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 73/81, 57.1 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 74/81, 56.8 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 75/81, 56.5 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 76/81, 56.2 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 77/81, 56.0 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 78/81, 55.8 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 79/81, 55.7 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 80/81, 55.6 task/s, elapsed: 1s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>] 81/81, 55.5 task/s, elapsed: 1s, ETA:     0s
+Start to convert detection format...
+[                                                  ] 0/81, elapsed: 0s, ETA:[                                                  ] 1/81, 23.9 task/s, elapsed: 0s, ETA:     3s[>                                                 ] 2/81, 24.0 task/s, elapsed: 0s, ETA:     3s[>                                                 ] 3/81, 24.1 task/s, elapsed: 0s, ETA:     3s[>>                                                ] 4/81, 24.1 task/s, elapsed: 0s, ETA:     3s[>>>                                               ] 5/81, 24.2 task/s, elapsed: 0s, ETA:     3s[>>>                                               ] 6/81, 24.3 task/s, elapsed: 0s, ETA:     3s[>>>>                                              ] 7/81, 24.2 task/s, elapsed: 0s, ETA:     3s[>>>>                                              ] 8/81, 24.2 task/s, elapsed: 0s, ETA:     3s[>>>>>                                             ] 9/81, 24.1 task/s, elapsed: 0s, ETA:     3s[>>>>>>                                            ] 10/81, 24.1 task/s, elapsed: 0s, ETA:     3s[>>>>>>                                            ] 11/81, 24.1 task/s, elapsed: 0s, ETA:     3s[>>>>>>>                                           ] 12/81, 24.1 task/s, elapsed: 0s, ETA:     3s[>>>>>>>>                                          ] 13/81, 24.1 task/s, elapsed: 1s, ETA:     3s[>>>>>>>>                                          ] 14/81, 24.1 task/s, elapsed: 1s, ETA:     3s[>>>>>>>>>                                         ] 15/81, 24.1 task/s, elapsed: 1s, ETA:     3s[>>>>>>>>>                                         ] 16/81, 24.1 task/s, elapsed: 1s, ETA:     3s[>>>>>>>>>>                                        ] 17/81, 24.1 task/s, elapsed: 1s, ETA:     3s[>>>>>>>>>>>                                       ] 18/81, 24.1 task/s, elapsed: 1s, ETA:     3s[>>>>>>>>>>>                                       ] 19/81, 24.1 task/s, elapsed: 1s, ETA:     3s[>>>>>>>>>>>>                                      ] 20/81, 24.0 task/s, elapsed: 1s, ETA:     3s[>>>>>>>>>>>>                                      ] 21/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>                                     ] 22/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>                                    ] 23/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>                                    ] 24/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>>                                   ] 25/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>>>                                  ] 26/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>>>                                  ] 27/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>>>>                                 ] 28/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>>>>                                 ] 29/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>>>>>                                ] 30/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>>>>>>                               ] 31/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>>>>>>                               ] 32/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>                              ] 33/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>                              ] 34/81, 24.0 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>                             ] 35/81, 23.9 task/s, elapsed: 1s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>                            ] 36/81, 23.9 task/s, elapsed: 2s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>                            ] 37/81, 23.9 task/s, elapsed: 2s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>                           ] 38/81, 23.9 task/s, elapsed: 2s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>                          ] 39/81, 23.9 task/s, elapsed: 2s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>                          ] 40/81, 23.9 task/s, elapsed: 2s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>>                         ] 41/81, 23.9 task/s, elapsed: 2s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>>                         ] 42/81, 23.9 task/s, elapsed: 2s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>>>                        ] 43/81, 23.8 task/s, elapsed: 2s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>>>>                       ] 44/81, 23.8 task/s, elapsed: 2s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>>>>                       ] 45/81, 23.8 task/s, elapsed: 2s, ETA:     2s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>                      ] 46/81, 23.8 task/s, elapsed: 2s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                     ] 47/81, 23.8 task/s, elapsed: 2s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                     ] 48/81, 23.8 task/s, elapsed: 2s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                    ] 49/81, 23.8 task/s, elapsed: 2s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                    ] 50/81, 23.8 task/s, elapsed: 2s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                   ] 51/81, 23.8 task/s, elapsed: 2s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                  ] 52/81, 23.8 task/s, elapsed: 2s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                  ] 53/81, 23.7 task/s, elapsed: 2s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                 ] 54/81, 23.7 task/s, elapsed: 2s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                 ] 55/81, 21.0 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>                ] 56/81, 21.1 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>               ] 57/81, 21.1 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>               ] 58/81, 21.1 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>              ] 59/81, 21.2 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>             ] 60/81, 21.2 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>             ] 61/81, 21.2 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>            ] 62/81, 21.3 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>            ] 63/81, 21.3 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>           ] 64/81, 21.3 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>          ] 65/81, 21.4 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>          ] 66/81, 21.4 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>         ] 67/81, 21.4 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>         ] 68/81, 21.5 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>        ] 69/81, 21.5 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>       ] 70/81, 21.5 task/s, elapsed: 3s, ETA:     1s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>       ] 71/81, 21.5 task/s, elapsed: 3s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>      ] 72/81, 21.6 task/s, elapsed: 3s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 73/81, 21.6 task/s, elapsed: 3s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>     ] 74/81, 21.6 task/s, elapsed: 3s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 75/81, 21.6 task/s, elapsed: 3s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>    ] 76/81, 21.6 task/s, elapsed: 4s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>   ] 77/81, 21.7 task/s, elapsed: 4s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 78/81, 21.7 task/s, elapsed: 4s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>  ] 79/81, 21.7 task/s, elapsed: 4s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> ] 80/81, 21.7 task/s, elapsed: 4s, ETA:     0s[>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>] 81/81, 21.8 task/s, elapsed: 4s, ETA:     0s
+Initializing nuScenes detection evaluation
+Loaded results from test/base_track_map/Thu_Jun_26_22_29_45_2025/results_nusc_det.json. Found detections for 81 samples.
+Loading annotations for mini_val split from nuScenes version: v1.0-mini
+  0%|                                                                                                                                                                                       | 0/81 [00:00<?, ?it/s] 62%|██████████████████████████████████████████████████████████████████████████████████████████████████████████▊                                                                  | 50/81 [00:00<00:00, 492.21it/s]100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 81/81 [00:00<00:00, 469.76it/s]
+Loaded ground truth annotations for 81 samples.
+Filtering predictions
+=> Original number of boxes: 22028
+=> After distance based filtering: 22028
+=> After LIDAR and RADAR points based filtering: 22028
+=> After bike rack filtering: 21993
+Filtering ground truth annotations
+=> Original number of boxes: 4441
+=> After distance based filtering: 3785
+=> After LIDAR and RADAR points based filtering: 3393
+=> After bike rack filtering: 3393
+Accumulating metric data...
+Calculating metrics...
+Saving metrics to: test/base_track_map/Thu_Jun_26_22_29_45_2025/det
+mAP: 0.2364
+mATE: 0.5558
+mASE: 0.4954
+mAOE: 0.5550
+mAVE: 0.5777
+mAAE: 0.2993
+NDS: 0.3699
+Eval time: 4.3s
+
+Per-class results:
+Object Class        	AP    	ATE   	ASE   	AOE   	AVE   	AAE   
+car                 	0.274 	0.313 	0.183 	0.189 	0.169 	0.056 
+truck               	0.222 	0.330 	0.260 	0.137 	0.070 	0.019 
+bus                 	0.584 	0.269 	0.258 	0.160 	1.038 	0.147 
+trailer             	0.000 	1.000 	1.000 	1.000 	1.000 	1.000 
+construction_vehicle	0.000 	1.000 	1.000 	1.000 	1.000 	1.000 
+pedestrian          	0.382 	0.541 	0.267 	0.471 	0.357 	0.168 
+motorcycle          	0.378 	0.479 	0.310 	0.819 	0.081 	0.005 
+bicycle             	0.035 	0.325 	0.273 	0.219 	0.907 	0.000 
+traffic_cone        	0.489 	0.302 	0.404 	nan   	nan   	nan   
+barrier             	0.000 	1.000 	1.000 	1.000 	nan   	nan   
+======
+Loading NuScenes tables for version v1.0-mini...
+23 category,
+8 attribute,
+4 visibility,
+911 instance,
+12 sensor,
+120 calibrated_sensor,
+31206 ego_pose,
+8 log,
+10 scene,
+404 sample,
+31206 sample_data,
+18538 sample_annotation,
+4 map,
+Done loading in 0.509 seconds.
+======
+Reverse indexing ...
+Done reverse indexing in 0.1 seconds.
+======
+Initializing nuScenes tracking evaluation
+Loaded results from test/base_track_map/Thu_Jun_26_22_29_45_2025/results_nusc.json. Found detections for 81 samples.
+Loading annotations for mini_val split from nuScenes version: v1.0-mini
+  0%|                                                                                                                                                                                       | 0/81 [00:00<?, ?it/s] 64%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████                                                              | 52/81 [00:00<00:00, 509.57it/s]100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 81/81 [00:00<00:00, 489.10it/s]
+Loaded ground truth annotations for 81 samples.
+Filtering tracks
+=> Original number of boxes: 8542
+=> After distance based filtering: 8542
+=> After LIDAR and RADAR points based filtering: 8542
+=> After bike rack filtering: 8542
+Filtering ground truth tracks
+=> Original number of boxes: 4402
+=> After distance based filtering: 3748
+=> After LIDAR and RADAR points based filtering: 3358
+=> After bike rack filtering: 3358
+Accumulating metric data...
+Computing metrics for class bicycle...
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   Computed thresholds
+
+Computing metrics for class bus...
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   Computed thresholds
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4707	0.000	0.271	0.788	216	33	19	7	7	103	19	77	7
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4724	0.000	0.282	0.697	184	33	17	10	6	82	17	59	6
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4741	0.000	0.282	0.697	184	33	17	10	6	82	17	59	6
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4765	0.000	0.273	0.606	176	33	14	13	6	75	14	55	6
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4886	0.000	0.373	0.606	122	33	14	13	6	48	14	28	6
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5100	0.400	0.402	0.515	82	33	15	16	2	26	15	9	2
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5135	1.000	0.312	0.182	66	33	6	27	0	6	6	0	0
+
+Computing metrics for class car...
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  1.05it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:05<00:00,  3.17s/it]                                                                                                                                                                                                                   Computed thresholds
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  9.21it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00,  2.40it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4580	0.000	0.357	0.453	81	2188	577	1197	414	4348	577	3357	414
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  9.76it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00,  2.67it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4820	0.000	0.352	0.439	81	2188	564	1228	396	3603	564	2643	396
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00,  6.02it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4946	0.000	0.351	0.411	81	2188	548	1289	351	2956	548	2057	351
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00,  6.90it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5023	0.000	0.356	0.388	81	2188	519	1339	330	2493	519	1644	330
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00,  7.68it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5051	0.000	0.349	0.354	81	2188	483	1413	292	2178	483	1403	292
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00, 10.24it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5137	0.000	0.332	0.307	81	2188	430	1517	241	1476	430	805	241
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00, 11.96it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5168	0.000	0.315	0.271	81	2188	388	1596	204	1205	388	613	204
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00, 14.74it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5238	0.000	0.309	0.228	81	2188	336	1689	163	886	336	387	163
+
+Computing metrics for class motorcycle...
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00, 19.80it/s]                                                                                                                                                                                                                   Computed thresholds
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4400	0.189	0.523	0.326	49	224	37	151	36	103	37	30	36
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4734	0.206	0.515	0.277	49	224	34	162	28	89	34	27	28
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5099	0.464	0.522	0.210	49	224	28	177	19	62	28	15	19
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5236	0.625	0.429	0.161	49	224	24	188	12	45	24	9	12
+
+Computing metrics for class pedestrian...
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:03<00:03,  3.81s/it]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:05<00:00,  2.34s/it]                                                                                                                                                                                                                   Computed thresholds
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  5.33it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4131	0.000	0.542	0.845	72	1088	512	169	407	4688	512	3769	407
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  5.51it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00,  3.53it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4372	0.000	0.551	0.826	72	1088	503	189	396	4455	503	3556	396
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  5.70it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4503	0.000	0.559	0.807	72	1088	492	210	386	4159	492	3281	386
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  5.89it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4591	0.000	0.561	0.791	72	1088	487	227	374	3934	487	3073	374
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  6.20it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4633	0.000	0.559	0.777	72	1088	476	243	369	3733	476	2888	369
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  6.57it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4717	0.000	0.564	0.744	72	1088	468	279	341	3388	468	2579	341
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  6.91it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4783	0.000	0.567	0.721	72	1088	451	304	333	3073	451	2289	333
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  7.31it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4814	0.000	0.562	0.693	72	1088	431	334	323	2879	431	2125	323
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  7.91it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4858	0.000	0.584	0.665	72	1088	424	364	300	2507	424	1783	300
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  2.63it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4939	0.000	0.603	0.611	72	1088	382	423	283	2082	382	1417	283
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  9.98it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4986	0.000	0.613	0.577	72	1088	372	460	256	1812	372	1184	256
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00, 15.39it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5014	0.000	0.612	0.551	72	1088	361	488	239	1633	361	1033	239
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00, 16.58it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5063	0.000	0.630	0.515	72	1088	346	528	214	1461	346	901	214
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 2/2 [00:00<00:00, 18.16it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5101	0.000	0.661	0.469	72	1088	333	578	177	1274	333	764	177
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s] 50%|████████████████████████████████████████████████████████████████████████████████████████                                                                                        | 1/2 [00:00<00:00,  2.97it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5143	0.000	0.660	0.423	72	1088	300	628	160	1058	300	598	160
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5190	0.000	0.649	0.360	65	1088	272	696	120	757	272	365	120
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5258	0.016	0.652	0.312	65	1088	243	749	96	578	243	239	96
+
+Computing metrics for class trailer...
+
+Computing metrics for class truck...
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   Computed thresholds
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.4532	0.000	0.350	0.316	57	95	18	65	12	89	18	59	12
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5014	0.000	0.313	0.232	57	95	17	73	5	55	17	33	5
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5018	0.000	0.313	0.232	57	95	17	73	5	52	17	30	5
+
+  0%|                                                                                                                                                                                        | 0/2 [00:00<?, ?it/s]                                                                                                                                                                                                                   		MOTAR	MOTP	Recall	Frames	GT	GT-Mtch	GT-Miss	GT-IDS	Pred	Pred-TP	Pred-FP	Pred-IDS
+thr_0.5075	0.600	0.326	0.200	57	95	15	76	4	25	15	6	4
+
+Calculating metrics...
+Saving metrics to: test/base_track_map/Thu_Jun_26_22_29_45_2025/track
+
+### Final results ###
+
+Per-class results:
+		AMOTA	AMOTP	RECALL	MOTAR	GT	MOTA	MOTP	MT	ML	FAF	TP	FP	FN	IDS	FRAG	TID	LGD
+bicycle 	0.000	2.000	0.000	0.000	41	0.000	2.000	0	7	500.0	0	nan	41	nan	nan	20.00	20.00
+bus     	0.125	1.130	0.515	0.400	33	0.182	0.402	0	0	11.0	15	9	16	2	2	0.00	16.50
+car     	0.000	1.668	0.453	0.000	2188	0.000	0.357	13	28	4144.4	577	3357	1197	414	143	2.26	3.94
+motorcy 	0.037	1.850	0.161	0.625	224	0.067	0.429	0	6	18.4	24	9	188	12	7	3.70	5.10
+pedestr 	0.000	1.403	0.312	0.016	1088	0.004	0.652	6	35	367.7	243	239	749	96	34	3.01	3.77
+trailer 	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan	nan
+truck   	0.015	1.790	0.200	0.600	95	0.095	0.326	0	3	10.5	15	6	76	4	4	3.75	7.00
+
+Aggregated results:
+AMOTA	0.030
+AMOTP	1.640
+RECALL	0.273
+MOTAR	0.274
+GT	611
+MOTA	0.058
+MOTP	0.694
+MT	19
+ML	79
+FAF	842.0
+TP	874
+FP	3620
+FN	2267
+IDS	528
+FRAG	190
+TID	5.45
+LGD	9.38
+Eval time: 29.9s
+
+Rendering curves
+aaaaaaaaaaaaaaaa54546454654654654646546aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa {'pts_bbox_NuScenes/car_AP_dist_0.5': 0.2043, 'pts_bbox_NuScenes/car_AP_dist_1.0': 0.2606, 'pts_bbox_NuScenes/car_AP_dist_2.0': 0.2779, 'pts_bbox_NuScenes/car_AP_dist_4.0': 0.3523, 'pts_bbox_NuScenes/car_trans_err': 0.3128, 'pts_bbox_NuScenes/car_scale_err': 0.1828, 'pts_bbox_NuScenes/car_orient_err': 0.1893, 'pts_bbox_NuScenes/car_vel_err': 0.1691, 'pts_bbox_NuScenes/car_attr_err': 0.0558, 'pts_bbox_NuScenes/mATE': 0.5558, 'pts_bbox_NuScenes/mASE': 0.4954, 'pts_bbox_NuScenes/mAOE': 0.555, 'pts_bbox_NuScenes/mAVE': 0.5777, 'pts_bbox_NuScenes/mAAE': 0.2993, 'pts_bbox_NuScenes/truck_AP_dist_0.5': 0.189, 'pts_bbox_NuScenes/truck_AP_dist_1.0': 0.2293, 'pts_bbox_NuScenes/truck_AP_dist_2.0': 0.2354, 'pts_bbox_NuScenes/truck_AP_dist_4.0': 0.2354, 'pts_bbox_NuScenes/truck_trans_err': 0.3299, 'pts_bbox_NuScenes/truck_scale_err': 0.26, 'pts_bbox_NuScenes/truck_orient_err': 0.137, 'pts_bbox_NuScenes/truck_vel_err': 0.0696, 'pts_bbox_NuScenes/truck_attr_err': 0.0185, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_trans_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_scale_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_orient_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_vel_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_attr_err': 1.0, 'pts_bbox_NuScenes/bus_AP_dist_0.5': 0.5722, 'pts_bbox_NuScenes/bus_AP_dist_1.0': 0.5878, 'pts_bbox_NuScenes/bus_AP_dist_2.0': 0.5878, 'pts_bbox_NuScenes/bus_AP_dist_4.0': 0.5878, 'pts_bbox_NuScenes/bus_trans_err': 0.2693, 'pts_bbox_NuScenes/bus_scale_err': 0.2579, 'pts_bbox_NuScenes/bus_orient_err': 0.1597, 'pts_bbox_NuScenes/bus_vel_err': 1.038, 'pts_bbox_NuScenes/bus_attr_err': 0.1466, 'pts_bbox_NuScenes/trailer_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/trailer_trans_err': 1.0, 'pts_bbox_NuScenes/trailer_scale_err': 1.0, 'pts_bbox_NuScenes/trailer_orient_err': 1.0, 'pts_bbox_NuScenes/trailer_vel_err': 1.0, 'pts_bbox_NuScenes/trailer_attr_err': 1.0, 'pts_bbox_NuScenes/barrier_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/barrier_trans_err': 1.0, 'pts_bbox_NuScenes/barrier_scale_err': 1.0, 'pts_bbox_NuScenes/barrier_orient_err': 1.0, 'pts_bbox_NuScenes/barrier_vel_err': nan, 'pts_bbox_NuScenes/barrier_attr_err': nan, 'pts_bbox_NuScenes/motorcycle_AP_dist_0.5': 0.1877, 'pts_bbox_NuScenes/motorcycle_AP_dist_1.0': 0.3451, 'pts_bbox_NuScenes/motorcycle_AP_dist_2.0': 0.4244, 'pts_bbox_NuScenes/motorcycle_AP_dist_4.0': 0.5532, 'pts_bbox_NuScenes/motorcycle_trans_err': 0.4793, 'pts_bbox_NuScenes/motorcycle_scale_err': 0.3097, 'pts_bbox_NuScenes/motorcycle_orient_err': 0.8187, 'pts_bbox_NuScenes/motorcycle_vel_err': 0.081, 'pts_bbox_NuScenes/motorcycle_attr_err': 0.0051, 'pts_bbox_NuScenes/bicycle_AP_dist_0.5': 0.0249, 'pts_bbox_NuScenes/bicycle_AP_dist_1.0': 0.0383, 'pts_bbox_NuScenes/bicycle_AP_dist_2.0': 0.0383, 'pts_bbox_NuScenes/bicycle_AP_dist_4.0': 0.0389, 'pts_bbox_NuScenes/bicycle_trans_err': 0.3245, 'pts_bbox_NuScenes/bicycle_scale_err': 0.2727, 'pts_bbox_NuScenes/bicycle_orient_err': 0.2192, 'pts_bbox_NuScenes/bicycle_vel_err': 0.9074, 'pts_bbox_NuScenes/bicycle_attr_err': 0.0, 'pts_bbox_NuScenes/pedestrian_AP_dist_0.5': 0.2531, 'pts_bbox_NuScenes/pedestrian_AP_dist_1.0': 0.3254, 'pts_bbox_NuScenes/pedestrian_AP_dist_2.0': 0.4402, 'pts_bbox_NuScenes/pedestrian_AP_dist_4.0': 0.5085, 'pts_bbox_NuScenes/pedestrian_trans_err': 0.5412, 'pts_bbox_NuScenes/pedestrian_scale_err': 0.2669, 'pts_bbox_NuScenes/pedestrian_orient_err': 0.4711, 'pts_bbox_NuScenes/pedestrian_vel_err': 0.3565, 'pts_bbox_NuScenes/pedestrian_attr_err': 0.1682, 'pts_bbox_NuScenes/traffic_cone_AP_dist_0.5': 0.4365, 'pts_bbox_NuScenes/traffic_cone_AP_dist_1.0': 0.5011, 'pts_bbox_NuScenes/traffic_cone_AP_dist_2.0': 0.5057, 'pts_bbox_NuScenes/traffic_cone_AP_dist_4.0': 0.514, 'pts_bbox_NuScenes/traffic_cone_trans_err': 0.3015, 'pts_bbox_NuScenes/traffic_cone_scale_err': 0.4036, 'pts_bbox_NuScenes/traffic_cone_orient_err': nan, 'pts_bbox_NuScenes/traffic_cone_vel_err': nan, 'pts_bbox_NuScenes/traffic_cone_attr_err': nan, 'pts_bbox_NuScenes/NDS': 0.36986512508818076, 'pts_bbox_NuScenes/mAP': 0.2363726629651816, 'pts_bbox_NuScenes/amota': 0.02958674234069114, 'pts_bbox_NuScenes/amotp': 1.64017389993397, 'pts_bbox_NuScenes/recall': 0.2733952881537635, 'pts_bbox_NuScenes/motar': 0.27357681755829905, 'pts_bbox_NuScenes/gt': 611.5, 'pts_bbox_NuScenes/mota': 0.05786596337099431, 'pts_bbox_NuScenes/motp': 0.6941986399119063, 'pts_bbox_NuScenes/mt': 19.0, 'pts_bbox_NuScenes/ml': 79.0, 'pts_bbox_NuScenes/faf': 842.0010041035165, 'pts_bbox_NuScenes/tp': 874.0, 'pts_bbox_NuScenes/fp': 3620.0, 'pts_bbox_NuScenes/fn': 2267.0, 'pts_bbox_NuScenes/ids': 528.0, 'pts_bbox_NuScenes/frag': 190.0, 'pts_bbox_NuScenes/tid': 5.452788324632178, 'pts_bbox_NuScenes/lgd': 9.3843695617782, 'drivable_iou': 0.45818760991096497, 'lanes_iou': 0.0, 'divider_iou': 0.0, 'crossing_iou': 0.0, 'contour_iou': 0.0}
+{'pts_bbox_NuScenes/car_AP_dist_0.5': 0.2043, 'pts_bbox_NuScenes/car_AP_dist_1.0': 0.2606, 'pts_bbox_NuScenes/car_AP_dist_2.0': 0.2779, 'pts_bbox_NuScenes/car_AP_dist_4.0': 0.3523, 'pts_bbox_NuScenes/car_trans_err': 0.3128, 'pts_bbox_NuScenes/car_scale_err': 0.1828, 'pts_bbox_NuScenes/car_orient_err': 0.1893, 'pts_bbox_NuScenes/car_vel_err': 0.1691, 'pts_bbox_NuScenes/car_attr_err': 0.0558, 'pts_bbox_NuScenes/mATE': 0.5558, 'pts_bbox_NuScenes/mASE': 0.4954, 'pts_bbox_NuScenes/mAOE': 0.555, 'pts_bbox_NuScenes/mAVE': 0.5777, 'pts_bbox_NuScenes/mAAE': 0.2993, 'pts_bbox_NuScenes/truck_AP_dist_0.5': 0.189, 'pts_bbox_NuScenes/truck_AP_dist_1.0': 0.2293, 'pts_bbox_NuScenes/truck_AP_dist_2.0': 0.2354, 'pts_bbox_NuScenes/truck_AP_dist_4.0': 0.2354, 'pts_bbox_NuScenes/truck_trans_err': 0.3299, 'pts_bbox_NuScenes/truck_scale_err': 0.26, 'pts_bbox_NuScenes/truck_orient_err': 0.137, 'pts_bbox_NuScenes/truck_vel_err': 0.0696, 'pts_bbox_NuScenes/truck_attr_err': 0.0185, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/construction_vehicle_trans_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_scale_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_orient_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_vel_err': 1.0, 'pts_bbox_NuScenes/construction_vehicle_attr_err': 1.0, 'pts_bbox_NuScenes/bus_AP_dist_0.5': 0.5722, 'pts_bbox_NuScenes/bus_AP_dist_1.0': 0.5878, 'pts_bbox_NuScenes/bus_AP_dist_2.0': 0.5878, 'pts_bbox_NuScenes/bus_AP_dist_4.0': 0.5878, 'pts_bbox_NuScenes/bus_trans_err': 0.2693, 'pts_bbox_NuScenes/bus_scale_err': 0.2579, 'pts_bbox_NuScenes/bus_orient_err': 0.1597, 'pts_bbox_NuScenes/bus_vel_err': 1.038, 'pts_bbox_NuScenes/bus_attr_err': 0.1466, 'pts_bbox_NuScenes/trailer_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/trailer_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/trailer_trans_err': 1.0, 'pts_bbox_NuScenes/trailer_scale_err': 1.0, 'pts_bbox_NuScenes/trailer_orient_err': 1.0, 'pts_bbox_NuScenes/trailer_vel_err': 1.0, 'pts_bbox_NuScenes/trailer_attr_err': 1.0, 'pts_bbox_NuScenes/barrier_AP_dist_0.5': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_1.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_2.0': 0.0, 'pts_bbox_NuScenes/barrier_AP_dist_4.0': 0.0, 'pts_bbox_NuScenes/barrier_trans_err': 1.0, 'pts_bbox_NuScenes/barrier_scale_err': 1.0, 'pts_bbox_NuScenes/barrier_orient_err': 1.0, 'pts_bbox_NuScenes/barrier_vel_err': nan, 'pts_bbox_NuScenes/barrier_attr_err': nan, 'pts_bbox_NuScenes/motorcycle_AP_dist_0.5': 0.1877, 'pts_bbox_NuScenes/motorcycle_AP_dist_1.0': 0.3451, 'pts_bbox_NuScenes/motorcycle_AP_dist_2.0': 0.4244, 'pts_bbox_NuScenes/motorcycle_AP_dist_4.0': 0.5532, 'pts_bbox_NuScenes/motorcycle_trans_err': 0.4793, 'pts_bbox_NuScenes/motorcycle_scale_err': 0.3097, 'pts_bbox_NuScenes/motorcycle_orient_err': 0.8187, 'pts_bbox_NuScenes/motorcycle_vel_err': 0.081, 'pts_bbox_NuScenes/motorcycle_attr_err': 0.0051, 'pts_bbox_NuScenes/bicycle_AP_dist_0.5': 0.0249, 'pts_bbox_NuScenes/bicycle_AP_dist_1.0': 0.0383, 'pts_bbox_NuScenes/bicycle_AP_dist_2.0': 0.0383, 'pts_bbox_NuScenes/bicycle_AP_dist_4.0': 0.0389, 'pts_bbox_NuScenes/bicycle_trans_err': 0.3245, 'pts_bbox_NuScenes/bicycle_scale_err': 0.2727, 'pts_bbox_NuScenes/bicycle_orient_err': 0.2192, 'pts_bbox_NuScenes/bicycle_vel_err': 0.9074, 'pts_bbox_NuScenes/bicycle_attr_err': 0.0, 'pts_bbox_NuScenes/pedestrian_AP_dist_0.5': 0.2531, 'pts_bbox_NuScenes/pedestrian_AP_dist_1.0': 0.3254, 'pts_bbox_NuScenes/pedestrian_AP_dist_2.0': 0.4402, 'pts_bbox_NuScenes/pedestrian_AP_dist_4.0': 0.5085, 'pts_bbox_NuScenes/pedestrian_trans_err': 0.5412, 'pts_bbox_NuScenes/pedestrian_scale_err': 0.2669, 'pts_bbox_NuScenes/pedestrian_orient_err': 0.4711, 'pts_bbox_NuScenes/pedestrian_vel_err': 0.3565, 'pts_bbox_NuScenes/pedestrian_attr_err': 0.1682, 'pts_bbox_NuScenes/traffic_cone_AP_dist_0.5': 0.4365, 'pts_bbox_NuScenes/traffic_cone_AP_dist_1.0': 0.5011, 'pts_bbox_NuScenes/traffic_cone_AP_dist_2.0': 0.5057, 'pts_bbox_NuScenes/traffic_cone_AP_dist_4.0': 0.514, 'pts_bbox_NuScenes/traffic_cone_trans_err': 0.3015, 'pts_bbox_NuScenes/traffic_cone_scale_err': 0.4036, 'pts_bbox_NuScenes/traffic_cone_orient_err': nan, 'pts_bbox_NuScenes/traffic_cone_vel_err': nan, 'pts_bbox_NuScenes/traffic_cone_attr_err': nan, 'pts_bbox_NuScenes/NDS': 0.36986512508818076, 'pts_bbox_NuScenes/mAP': 0.2363726629651816, 'pts_bbox_NuScenes/amota': 0.02958674234069114, 'pts_bbox_NuScenes/amotp': 1.64017389993397, 'pts_bbox_NuScenes/recall': 0.2733952881537635, 'pts_bbox_NuScenes/motar': 0.27357681755829905, 'pts_bbox_NuScenes/gt': 611.5, 'pts_bbox_NuScenes/mota': 0.05786596337099431, 'pts_bbox_NuScenes/motp': 0.6941986399119063, 'pts_bbox_NuScenes/mt': 19.0, 'pts_bbox_NuScenes/ml': 79.0, 'pts_bbox_NuScenes/faf': 842.0010041035165, 'pts_bbox_NuScenes/tp': 874.0, 'pts_bbox_NuScenes/fp': 3620.0, 'pts_bbox_NuScenes/fn': 2267.0, 'pts_bbox_NuScenes/ids': 528.0, 'pts_bbox_NuScenes/frag': 190.0, 'pts_bbox_NuScenes/tid': 5.452788324632178, 'pts_bbox_NuScenes/lgd': 9.3843695617782, 'drivable_iou': 0.45818760991096497, 'lanes_iou': 0.0, 'divider_iou': 0.0, 'crossing_iou': 0.0, 'contour_iou': 0.0}
